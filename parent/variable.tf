@@ -1,0 +1,2 @@
+variable "parentrg"{}
+variable "parentstgaccount"{}
